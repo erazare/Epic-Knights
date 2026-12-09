@@ -30,7 +30,8 @@
     "fabricloader": ">=${min_fabric_loader_version}",
     "minecraft": ">=${minecraft_min_version} <${minecraft_max_version}",
     "architectury": ">=${architectury_api_version}",
-    "cloth-config2": ">=${cloth_config_version}"
+    "cloth-config2": ">=${cloth_config_version}",
+    "epic_knights_ores_and_alloys": ">=1.1"
   },
   "custom": {
     "modmenu": {
